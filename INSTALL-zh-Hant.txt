@@ -1,0 +1,8 @@
+fx-50FH II Offline｜安裝說明
+非官方網頁計算機離線改版。原作者 throwingogo-hub，原始碼 MIT 授權，詳見 LICENSE。
+1. 解壓 ZIP，將所有內容（包括 js、css、assets、output 資料夾）上載到有權使用的 HTTPS 靜態網站。
+2. GitHub Pages：建立公開 repository，將檔案放在根目錄，Settings > Pages > Deploy from a branch > main > /(root) > Save。
+3. iPhone Safari 開啟網站，等待「離線就緒 · Offline ready」。分享 > 加入主畫面，開啟「以網頁 App 開啟」（如有此選項）。
+4. 從主畫面啟動一次，保持連線直到顯示離線就緒。關閉 App，開啟飛行模式並關閉 Wi-Fi，再重新開啟測試。
+注意：iOS 可能清除網站儲存資料；如離線功能失效，重新連線載入。不是 App Store 原生 App。不能用 iPhone 檔案 App 直接打開 index.html 安裝 Service Worker。
+原始專案：https://github.com/throwingogo-hub/fx-50fh-ii
